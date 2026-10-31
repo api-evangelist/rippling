@@ -1,4 +1,4 @@
-# Rippling (rippling)
+# Rippling
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,380 +66,166 @@
 
 Rippling is a unified workforce platform spanning HR, IT, and Finance with programmable APIs for employees, payroll, devices, apps, time tracking, benefits, expenses, and SCIM identity provisioning.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/rippling/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/rippling/refs/heads/main/apis.yml)
+**Areas:** Human Resources · HCM · Payroll · IT · Identity · SCIM · Devices · Spend Management · Identity Federation
 
-## Tags
+## Rippling on APIs.io
 
-- HR
-- HCM
-- Payroll
-- IT
-- Identity
-- SCIM
-- Devices
-- Spend Management
+Everything profiled for Rippling is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/rippling/](https://apis.io/providers/rippling/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (21)
 
-- **Created:** 2026-05-08
-- **Modified:** 2026-05-30
+- [Rippling Employees API](https://apis.io/apis/rippling/rippling-employees-api/) — Read and write employee records — personal information, employment details, manager hierarchy, work email, work location, and custom employee fields — for…
+- [Rippling Companies API](https://apis.io/apis/rippling/rippling-companies-api/) — Retrieve company-level metadata, legal entities, business addresses, and account-wide configuration scoped to the authenticated tenant.
+- [Rippling Departments API](https://apis.io/apis/rippling/rippling-departments-api/) — List and manage departments and the hierarchical org structure used to group employees and route approvals.
+- [Rippling Teams API](https://apis.io/apis/rippling/rippling-teams-api/) — Manage cross-functional teams that group employees independently of the department hierarchy.
+- [Rippling Work Locations API](https://apis.io/apis/rippling/rippling-work-locations-api/) — Read and manage company work locations including office addresses and remote-work designations referenced by employee records.
+- [Rippling Payroll API](https://apis.io/apis/rippling/rippling-payroll-api/) — Push earnings, deductions, and reimbursements into Rippling Payroll for off-cycle and on-cycle pay runs, and read pay-history events.
+- [Rippling Time Off API](https://apis.io/apis/rippling/rippling-time-off-api/) — Submit and manage time-off requests, leave balances, and policies for vacation, sick leave, and other absence categories.
+- [Rippling Time Tracking API](https://apis.io/apis/rippling/rippling-time-tracking-api/) — Capture clock-in / clock-out events, hourly timesheets, breaks, and shift schedules for hourly and shift-based workers.
+- [Rippling Benefits API](https://apis.io/apis/rippling/rippling-benefits-api/) — Retrieve employee benefits enrollments, dependents, and plan details across health, dental, vision, and other insurance lines.
+- [Rippling Expenses API](https://apis.io/apis/rippling/rippling-expenses-api/) — Submit and approve employee expense reports, attach receipts, and reimburse approved expenses through Rippling Spend.
+- [Rippling Corporate Cards API](https://apis.io/apis/rippling/rippling-corporate-cards-api/) — Issue, manage, and reconcile corporate cards, spend limits, and transactions for Rippling Spend customers.
+- [Rippling Bill Pay API](https://apis.io/apis/rippling/rippling-bill-pay-api/) — Manage vendor invoices, approvals, and payments through Rippling Bill Pay for accounts-payable workflows.
+- [Rippling Recruiting API](https://apis.io/apis/rippling/rippling-recruiting-api/) — Sync candidates, applications, and offers between external ATS platforms and Rippling's recruiting and onboarding flows.
+- [Rippling Onboarding API](https://apis.io/apis/rippling/rippling-onboarding-api/) — Trigger new-hire onboarding, capture personal details, distribute offer letters and policy documents, and provision day-one access.
+- [Rippling Devices API](https://apis.io/apis/rippling/rippling-devices-api/) — Manage company-owned devices, MDM enrollment, ownership assignment, and lifecycle status across macOS, Windows, iOS, and Android.
+- [Rippling Apps API](https://apis.io/apis/rippling/rippling-apps-api/) — Manage SaaS app provisioning, role assignment, and de-provisioning across the Rippling Apps catalog for IT teams.
+- [Rippling SCIM API](https://apis.io/apis/rippling/rippling-scim-api/) — SCIM 2.0 endpoints for inbound user, group, and role provisioning from identity providers (Okta, Azure AD, Google) and outbound to partner SaaS applications.
+- [Rippling SSO API](https://apis.io/apis/rippling/rippling-sso-api/) — Configure SAML/OIDC single sign-on between Rippling as an IdP and external service providers, plus SP integrations into Rippling.
+- [Rippling Custom Fields API](https://apis.io/apis/rippling/rippling-custom-fields-api/) — Define and read custom fields attached to employees, departments, and other Rippling resources for tenant-specific metadata.
+- [Rippling Webhooks API](https://apis.io/apis/rippling/rippling-webhooks-api/) — Subscribe to Rippling events (employee created/updated/terminated, time-off approved, payroll finalized, device assigned) for near real-time downstream…
+- [Rippling Platform API](https://apis.io/apis/rippling/rippling-platform-api/) — The Rippling Platform API exposes core HRIS resources — companies, employees, departments, work locations, custom fields, employment types, and compensation…
 
-## APIs
+### Published properties
 
-### Rippling Platform API
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-The Rippling Platform API exposes core HRIS resources — companies, employees, departments, work locations, custom fields, employment types, and compensation history — for partners building HR-data integrations.
+#### AsyncAPI (1)
 
-#### Tags
+Event-driven and webhook contracts.
 
-- Platform
-- HRIS
-- Workforce
+- [Rippling Partner Webhooks](https://apis.io/asyncapis/rippling/rippling-webhooks-asyncapi/)
 
-#### Properties
+#### Event channels (1)
 
-- [Documentation](https://developer.rippling.com/)
-- [API Reference](https://developer.rippling.com/docs/rippling-api)
-- [Postman Collection](collections/rippling.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/rippling.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Individual events and webhooks the provider emits.
 
-### Rippling Employees API
+- [/](https://apis.io/channels/rippling/untitled/)
 
-Read and write employee records — personal information, employment details, manager hierarchy, work email, work location, and custom employee fields — for active and terminated workers.
+#### GraphQL (1)
 
-#### Tags
+GraphQL schemas.
 
-- Employees
-- Workers
-- Profiles
+- [Moved to /providers/rippling/](https://apis.io/graphqls/rippling/rippling-graphql/)
 
-#### Properties
+#### Agentic access (1)
 
-- [Documentation](https://developer.rippling.com/)
-- [Postman Collection](collections/rippling.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/rippling.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Which operations an agent can call, which act, and which need a human in the loop.
 
-### Rippling Companies API
+- [Rippling Agentic Access](https://apis.io/agentic-access/rippling/rippling-agentic-access/)
 
-Retrieve company-level metadata, legal entities, business addresses, and account-wide configuration scoped to the authenticated tenant.
+#### Collections (2)
 
-#### Tags
+Postman and Open Collection request collections.
 
-- Companies
-- Tenants
+- [Rippling Platform API (Base API)](https://apis.io/collections/rippling/open-rippling/)
+- [Rippling API (Base API) Platform API](https://apis.io/collections/rippling/open-rippling-platform-api/)
 
-#### Properties
+#### Governance rules (1)
 
-- [Documentation](https://developer.rippling.com/)
-- [Postman Collection](collections/rippling.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/rippling.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Spectral rulesets for the provider's contracts.
 
-### Rippling Departments API
+- [Rippling — asyncapi rules](https://apis.io/rules/rippling/rippling-asyncapi-spectral-rules/)
 
-List and manage departments and the hierarchical org structure used to group employees and route approvals.
+#### Security (2)
 
-#### Tags
+Authentication, trust centre, and vulnerability disclosure.
 
-- Departments
-- Org Structure
+- [Rippling Authentication](https://apis.io/security/rippling/rippling-authentication/)
+- [Rippling Domain Security](https://apis.io/security/rippling/rippling-domain-security/)
 
-#### Properties
+#### Plans and pricing (1)
 
-- [Documentation](https://developer.rippling.com/)
-- [Postman Collection](collections/rippling.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/rippling.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Published plans, tiers and prices.
 
-### Rippling Teams API
+- [Rippling Plans Pricing](https://apis.io/plans/rippling/rippling-plans-pricing/)
 
-Manage cross-functional teams that group employees independently of the department hierarchy.
+#### Rate limits (1)
 
-#### Tags
+Published request limits.
 
-- Teams
-- Org Structure
+- [Rippling Rate Limits](https://apis.io/rate-limits/rippling/rippling-rate-limits/)
 
-#### Properties
+#### FinOps (1)
 
-- [Documentation](https://developer.rippling.com/)
-- [Postman Collection](collections/rippling.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/rippling.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+What the API costs to run, by operation.
 
-### Rippling Work Locations API
+- [Rippling Finops](https://apis.io/finops/rippling/rippling-finops/)
 
-Read and manage company work locations including office addresses and remote-work designations referenced by employee records.
+## Where to find this API
 
-#### Tags
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- Locations
-- Offices
-
-#### Properties
-
-- [Documentation](https://developer.rippling.com/)
-- [Postman Collection](collections/rippling.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/rippling.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Rippling Payroll API
-
-Push earnings, deductions, and reimbursements into Rippling Payroll for off-cycle and on-cycle pay runs, and read pay-history events.
-
-#### Tags
-
-- Payroll
-- Earnings
-- Deductions
-
-#### Properties
-
-- [Documentation](https://developer.rippling.com/)
-- [Postman Collection](collections/rippling.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/rippling.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Rippling Time Off API
-
-Submit and manage time-off requests, leave balances, and policies for vacation, sick leave, and other absence categories.
-
-#### Tags
-
-- Time Off
-- Leave
-- PTO
-
-#### Properties
-
-- [Documentation](https://developer.rippling.com/)
-- [Postman Collection](collections/rippling.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/rippling.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Rippling Time Tracking API
-
-Capture clock-in / clock-out events, hourly timesheets, breaks, and shift schedules for hourly and shift-based workers.
-
-#### Tags
-
-- Time Tracking
-- Timesheets
-- Shifts
-
-#### Properties
-
-- [Documentation](https://developer.rippling.com/)
-- [Postman Collection](collections/rippling.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/rippling.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Rippling Benefits API
-
-Retrieve employee benefits enrollments, dependents, and plan details across health, dental, vision, and other insurance lines.
-
-#### Tags
-
-- Benefits
-- Insurance
-
-#### Properties
-
-- [Documentation](https://developer.rippling.com/)
-- [Postman Collection](collections/rippling.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/rippling.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Rippling Expenses API
-
-Submit and approve employee expense reports, attach receipts, and reimburse approved expenses through Rippling Spend.
-
-#### Tags
-
-- Expenses
-- Reimbursements
-- Spend
-
-#### Properties
-
-- [Documentation](https://developer.rippling.com/)
-- [Postman Collection](collections/rippling.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/rippling.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Rippling Corporate Cards API
-
-Issue, manage, and reconcile corporate cards, spend limits, and transactions for Rippling Spend customers.
-
-#### Tags
-
-- Cards
-- Spend
-- Bill Pay
-
-#### Properties
-
-- [Documentation](https://developer.rippling.com/)
-- [Postman Collection](collections/rippling.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/rippling.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Rippling Bill Pay API
-
-Manage vendor invoices, approvals, and payments through Rippling Bill Pay for accounts-payable workflows.
-
-#### Tags
-
-- Bill Pay
-- AP
-- Invoices
-
-#### Properties
-
-- [Documentation](https://developer.rippling.com/)
-- [Postman Collection](collections/rippling.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/rippling.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Rippling Recruiting API
-
-Sync candidates, applications, and offers between external ATS platforms and Rippling's recruiting and onboarding flows.
-
-#### Tags
-
-- Recruiting
-- ATS
-- Candidates
-
-#### Properties
-
-- [Documentation](https://developer.rippling.com/)
-- [Postman Collection](collections/rippling.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/rippling.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Rippling Onboarding API
-
-Trigger new-hire onboarding, capture personal details, distribute offer letters and policy documents, and provision day-one access.
-
-#### Tags
-
-- Onboarding
-- Hires
-
-#### Properties
-
-- [Documentation](https://developer.rippling.com/)
-- [Postman Collection](collections/rippling.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/rippling.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Rippling Devices API
-
-Manage company-owned devices, MDM enrollment, ownership assignment, and lifecycle status across macOS, Windows, iOS, and Android.
-
-#### Tags
-
-- Devices
-- MDM
-- IT
-
-#### Properties
-
-- [Documentation](https://developer.rippling.com/)
-- [Postman Collection](collections/rippling.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/rippling.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Rippling Apps API
-
-Manage SaaS app provisioning, role assignment, and de-provisioning across the Rippling Apps catalog for IT teams.
-
-#### Tags
-
-- Apps
-- SaaS Management
-- Provisioning
-
-#### Properties
-
-- [Documentation](https://developer.rippling.com/)
-- [Postman Collection](collections/rippling.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/rippling.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Rippling SCIM API
-
-SCIM 2.0 endpoints for inbound user, group, and role provisioning from identity providers (Okta, Azure AD, Google) and outbound to partner SaaS applications.
-
-#### Tags
-
-- SCIM
-- Identity
-- Provisioning
-
-#### Properties
-
-- [Documentation](https://developer.rippling.com/)
-- [Postman Collection](collections/rippling.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/rippling.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Rippling SSO API
-
-Configure SAML/OIDC single sign-on between Rippling as an IdP and external service providers, plus SP integrations into Rippling.
-
-#### Tags
-
-- SSO
-- Identity
-- SAML
-
-#### Properties
-
-- [Documentation](https://developer.rippling.com/)
-- [Postman Collection](collections/rippling.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/rippling.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Rippling Custom Fields API
-
-Define and read custom fields attached to employees, departments, and other Rippling resources for tenant-specific metadata.
-
-#### Tags
-
-- Custom Fields
-- Metadata
-
-#### Properties
-
-- [Documentation](https://developer.rippling.com/)
-- [Postman Collection](collections/rippling.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/rippling.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Rippling Webhooks API
-
-Subscribe to Rippling events (employee created/updated/terminated, time-off approved, payroll finalized, device assigned) for near real-time downstream integration.
-
-#### Tags
-
-- Webhooks
-- Events
-
-#### Properties
-
-- [Documentation](https://developer.rippling.com/)
-- [Webhooks](https://developer.rippling.com/documentation/developer-portal/v2-guides/webhooks)
-- [Webhooks](https://developer.rippling.com/documentation/rippling-platform/developer/webhooks)
-- [AsyncAPI](asyncapi/rippling-webhooks-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
-- [Postman Collection](collections/rippling.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/rippling.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
-
-- [LinkedIn](https://www.linkedin.com/company/rippling)
 - [Website](https://www.rippling.com/)
 - [Documentation](https://developer.rippling.com/)
-- [API Reference](https://developer.rippling.com/docs/rippling-api)
+- [API reference](https://developer.rippling.com/docs/rippling-api)
 - [Pricing](https://www.rippling.com/pricing)
-- [Login](https://app.rippling.com/login)
-- [Status Page](https://status.rippling.com/)
-- [Blog](https://www.rippling.com/blog)
 - [Support](https://support.rippling.com/)
-- [GitHub Organization](https://github.com/Rippling)
-- [Privacy Policy](https://www.rippling.com/privacy)
-- [Terms of Service](https://www.rippling.com/terms)
-- [Plans](plans/rippling-plans-pricing.yml)
-- [Rate Limits](rate-limits/rippling-rate-limits.yml)
-- [Fin Ops](finops/rippling-finops.yml)
-- [Features](undefined)
-- [Integrations](https://www.rippling.com/platform/integrations)
-- [L L Ms Txt](https://developer.rippling.com/llms.txt)
+- [Blog](https://www.rippling.com/blog)
+- [Terms of service](https://www.rippling.com/terms)
+- [Privacy policy](https://www.rippling.com/privacy)
+- [GitHub](https://github.com/Rippling)
+- [Status](https://status.rippling.com/)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 31.0** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 46.4 |
+| Contract quality | 57.6 |
+| Contract governance | 11.4 |
+| Operational transparency | 34.2 |
+| Developer ergonomics | 14.3 |
+| Access clarity | 25.0 |
+
+**Agent readiness 20.7** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | derived (partial credit) |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 11.8** — Employment & Payroll
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/rippling/](https://apis.io/providers/rippling/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Rippling: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/rippling/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
