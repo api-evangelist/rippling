@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Rippling is a unified workforce platform spanning HR, IT, and Finance with programmable APIs for employees, payroll, devices, apps, time tracking, benefits, expenses, and SCIM identity provisioning.
+Rippling offers a unified platform that combines HR, payroll, IT, and finance tools to manage a company’s global workforce. It enables businesses to onboard, pay, and administer employees and contractors, while providing identity and access management, device management, and compliance automation. The system integrates data across roles, locations, and reporting lines to support reporting, analytics, and AI‑driven automation.
 
 **Areas:** Human Resources · HCM · Payroll · IT · Identity · SCIM · Devices · Spend Management · Identity Federation
 
@@ -100,10 +100,11 @@ Everything profiled for Rippling is published on APIs.io rather than in this rep
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
+- [Rippling Webhooks](https://apis.io/asyncapis/rippling/rippling-webhooks/)
 - [Rippling Partner Webhooks](https://apis.io/asyncapis/rippling/rippling-webhooks-asyncapi/)
 
 #### Event channels (1)
@@ -111,12 +112,6 @@ Event-driven and webhook contracts.
 Individual events and webhooks the provider emits.
 
 - [/](https://apis.io/channels/rippling/untitled/)
-
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/rippling/](https://apis.io/graphqls/rippling/rippling-graphql/)
 
 #### Agentic access (1)
 
@@ -131,11 +126,18 @@ Postman and Open Collection request collections.
 - [Rippling Platform API (Base API)](https://apis.io/collections/rippling/open-rippling/)
 - [Rippling API (Base API) Platform API](https://apis.io/collections/rippling/open-rippling-platform-api/)
 
-#### Governance rules (1)
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Rippling Platform Api Phrasing Overlay](https://apis.io/overlays/rippling/rippling-platform-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Rippling — asyncapi rules](https://apis.io/rules/rippling/rippling-asyncapi-spectral-rules/)
+- [Rippling API Rules](https://apis.io/rules/rippling/rippling-rules/)
 
 #### Security (2)
 
@@ -168,29 +170,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.rippling.com/)
 - [Documentation](https://developer.rippling.com/)
-- [API reference](https://developer.rippling.com/docs/rippling-api)
+- [Getting started](https://developer.rippling.com/documentation/rest-api/essentials/quickstart)
 - [Pricing](https://www.rippling.com/pricing)
-- [Support](https://support.rippling.com/)
+- [Support](https://help.rippling.com)
 - [Blog](https://www.rippling.com/blog)
-- [Terms of service](https://www.rippling.com/terms)
+- [Security](https://www.rippling.com/security)
+- [Trust centre](https://trust.rippling.com/)
 - [Privacy policy](https://www.rippling.com/privacy)
 - [GitHub](https://github.com/Rippling)
 - [Status](https://status.rippling.com/)
 
 ## API Evangelist rating
 
-**Kin Score 31.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 33.2** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 46.4 |
-| Contract quality | 57.6 |
+| Contract quality | 59.2 |
 | Contract governance | 11.4 |
-| Operational transparency | 34.2 |
-| Developer ergonomics | 14.3 |
-| Access clarity | 25.0 |
+| Operational transparency | 33.3 |
+| Developer ergonomics | 23.8 |
+| Access clarity | 29.8 |
 
-**Agent readiness 20.7** — agent-aware
+**Agent readiness 28.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -200,21 +203,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Employment & Payroll
+**Regulatory alignment 5.9** — Employment & Payroll
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/rippling/](https://apis.io/providers/rippling/).
 
