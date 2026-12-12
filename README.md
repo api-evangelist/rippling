@@ -176,6 +176,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Blog](https://www.rippling.com/blog)
 - [Security](https://www.rippling.com/security)
 - [Trust centre](https://trust.rippling.com/)
+- [Terms of service](https://app.rippling.com/tos)
 - [Privacy policy](https://www.rippling.com/privacy)
 - [GitHub](https://github.com/Rippling)
 - [Status](https://status.rippling.com/)
